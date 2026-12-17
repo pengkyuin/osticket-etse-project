@@ -1,0 +1,5 @@
+attachments/*
+!attachments/.htaccess
+!attachments/.keep
+.DS_Store
+Thumbs.db
