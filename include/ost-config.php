@@ -41,10 +41,10 @@ define('ADMIN_EMAIL','mimibazilah21@gmail.com');
 #
 define('DBTYPE','mysql');
 #  DBHOST can have comma separated hosts (e.g db1:6033,db2:6033)
-define('DBHOST','localhost');
-define('DBNAME','osticket');
-define('DBUSER','osticket_user');
-define('DBPASS','osticket123');
+define('DBHOST', getenv('MYSQLHOST') ? getenv('MYSQLHOST') . ':' . getenv('MYSQLPORT') : 'localhost');
+define('DBNAME', getenv('MYSQLDATABASE') ?: 'osticket');
+define('DBUSER', getenv('MYSQLUSER') ?: 'osticket_user');
+define('DBPASS', getenv('MYSQLPASSWORD') ?: 'osticket123');
 
 # Database TCP/IP Connect Timeout (default: 3 seconds)
 # Timeout is important when DBHOST has multiple proxies to try
